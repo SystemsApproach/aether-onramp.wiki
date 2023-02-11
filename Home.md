@@ -5,6 +5,7 @@ Home for the TODO list...
 * Put each version on equal footing
 * Streamline option defaults
 * Delete unused bits
+* Specify requirements for BYO-Kubernetes scenario.
 
 ## Stage 2: GitOps
 * Add missing component (from https://github.com/opennetworkinglab/aether-configs)
