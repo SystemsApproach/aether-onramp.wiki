@@ -10,7 +10,7 @@ Home for the TODO list...
 ## Stage 2: GitOps
 * Add missing component (from https://github.com/opennetworkinglab/aether-configs)
 * Automate AMP configs (ROC Models & Monitoring Dashboards)
-* Unify with manual approach (e.g., values.yaml files, clean-related targets, milestones)
+* Reconcile with manual approach (e.g., values.yaml files, clean-related targets, milestones)
 
 ## Stage 3: Physical Base Station
 * Demystify value.yaml files
