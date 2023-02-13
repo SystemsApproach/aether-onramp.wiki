@@ -23,10 +23,10 @@ Home for the TODO list...
 
 ## Stage 5: Scale Up
 * Add servers to cluster
-* Add slices
+* Add UPF instances (and Slices)
 * Add base stations
 
 ## Stage 6: Incorporate SD-RAN
-* Prue options (OAI Hardware & RAN Sim)
+* Prune options (OAI Hardware & RAN Sim)
 * Run on RKE2.0 (rather than Kubespray)
 * Integrate with SD-Core (rather than OMEC)
