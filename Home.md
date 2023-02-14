@@ -1,4 +1,4 @@
-Home for the TODO list...
+High-level Roadmap for the Aether OnRamp project.
 
 ## Stage 1: Get Started
 * Modularize Makefile
