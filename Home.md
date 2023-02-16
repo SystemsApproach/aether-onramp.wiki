@@ -9,12 +9,13 @@ High-level Roadmap for the Aether OnRamp project.
 
 ## Stage 2: GitOps
 * Add missing component (from https://github.com/opennetworkinglab/aether-configs)
-* Automate AMP configs (ROC Models & Monitoring Dashboards)
+* Automatically load AMP config files (ROC Models & Monitoring Dashboards)
 * Reconcile with manual approach (e.g., values.yaml files, clean-related targets, milestones)
 
-## Stage 3: Physical Base Station
+## Stage 3: Physical Base Stations
 * Demystify value.yaml files
 * Define a "SIM burning" process
+* Add second base station
 
 ## Stage 4: Network Config
 * Make SR-IOV one (of possibly many) options
@@ -24,9 +25,8 @@ High-level Roadmap for the Aether OnRamp project.
 ## Stage 5: Scale Up
 * Add servers to cluster
 * Add UPF instances (and Slices)
-* Add base stations
 
 ## Stage 6: Incorporate SD-RAN
-* Prune options (OAI Hardware & RAN Sim)
+* Prune options (focus on OAI Hardware & RAN Sim)
 * Run on RKE2.0 (rather than Kubespray)
 * Integrate with SD-Core (rather than OMEC)
