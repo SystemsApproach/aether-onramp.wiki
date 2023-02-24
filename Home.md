@@ -20,15 +20,14 @@ AiaB already supports 4G small cells.
 Also need to do the following:
 * Demystify value.yaml files
 * Define a "SIM burning" process
-* Add second base station
+* Add a second (and third) base station
 
 ## Stage 4: Scale Service
 
-Add a second (and third) base station, plus
-spin up multiple Slices and UPF instances.
+Spin up multiple Slices and UPF instances.
 The AiaB-UERANSIM project by Tiago Barros 
 (https://github.com/dot-1q/AiaB-UERANSIM) 
-shows how to do the latter, which provides
+documents one way to do this, which provides
 a good starting point.
 
 ## Stage 4: Network Config
