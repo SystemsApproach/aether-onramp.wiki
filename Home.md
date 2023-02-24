@@ -22,7 +22,7 @@ Also need to do the following:
 * Define a "SIM burning" process
 * Add a second (and third) base station
 
-## Stage 4: Scale Service
+## Stage 4: Scale SD-Core
 
 Spin up multiple Slices and UPF instances.
 The AiaB-UERANSIM project by Tiago Barros 
@@ -30,7 +30,7 @@ The AiaB-UERANSIM project by Tiago Barros
 documents one way to do this, which provides
 a good starting point.
 
-## Stage 4: Network Config
+## Stage 5: Network Config
 
 Factor out how the network is configured, making
 it easier to support different options. Specific
@@ -39,13 +39,13 @@ tasks include:
 * Explain the set of alternatives to be supported.
 * Specify requirements for any additional options.
 
-## Stage 5: Scale Cluster
+## Stage 6: Scale Cluster
 
 Grow the cluster from a single server to multiple
 servers. Describe the process for deploying additional
 edge services.
 
-## Stage 6: Incorporate SD-RAN
+## Stage 7: Incorporate SD-RAN
 * Prune options (focus on OAI Hardware & RAN Sim)
 * Run on RKE2.0 (rather than Kubespray)
 * Integrate with SD-Core (rather than OMEC)
