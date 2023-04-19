@@ -15,7 +15,8 @@ An initial version of this exists. Remaining tasks include:
 ## Stage 3: Physical Base Stations
 
 A working 5G system now exists, but we still need to do the following:
-* Bring ROC models and Monitoring panels in sync with running SD-Core
+* Bring ROC models in sync with running SD-Core
+* Monitoring dashboard is incomplete
 * Document the value.yaml files
 * Better describe the "SIM burning" process
 * Add a second (and third) base station
