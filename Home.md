@@ -14,11 +14,9 @@ An initial version of this exists. Remaining tasks include:
 
 ## Stage 3: Physical Base Stations
 
-AiaB already supports 4G small cells, which will remain an option,
-but 5G will be the focus going forward. A working 5G system now exists
-in OnRamp, but we still need to do the following:
+A working 5G system now exists, but we still need to do the following:
+* Bring ROC models and Monitoring panels in sync with running SD-Core
 * Document the value.yaml files
-* Bring ROC Models file and SD-Core value file in sync
 * Better describe the "SIM burning" process
 * Add a second (and third) base station
 * Continuously monitor from Raspberry Pi + Dongle
