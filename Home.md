@@ -15,9 +15,7 @@ An initial version of this exists. Remaining tasks include:
 ## Stage 3: Physical Base Stations
 
 A working 5G system now exists, but we still need to do the following:
-* Bring ROC models in sync with running SD-Core
-* Monitoring dashboard is incomplete
-* Document the value.yaml files
+* Monitoring dashboard is incomplete (and not fully functional)
 * Better describe the "SIM burning" process
 * Add a second (and third) base station
 * Continuously monitor from Raspberry Pi + Dongle
@@ -25,25 +23,21 @@ A working 5G system now exists, but we still need to do the following:
 ## Stage 4: Scale Cluster
 
 Grow the cluster from a single server to multiple
-servers. Describe the process for deploying additional
-edge services.
+servers. Work on this stage is currently underway, 
+and includes an effort to decouple gNBSIM from 
+SD-Core, with both able to scale separately. This should
+also unify how the Kubernetes cluster connects to external 
+RAN elements (whether they are physical or simulated).
 
 ## Stage 5: Scale SD-Core
 
 Spin up multiple Slices and UPF instances.
-The AiaB-UERANSIM project by Tiago Barros 
-(https://github.com/dot-1q/AiaB-UERANSIM) 
-documents one way to do this, which provides
-a good starting point.
 
 ## Stage 6: Generalize Network Config
 
 Factor out how the network is configured, making
-it easier to support different options. Specific
-tasks include:
-* Make SR-IOV one (of possibly many) options.
-* Explain the set of alternatives to be supported.
-* Specify requirements for any additional options.
+it easier to support different options, including
+SR-IOV.
 
 ## Stage 7: Incorporate SD-RAN
 * Prune options (focus on OAI Hardware & RAN Sim)
