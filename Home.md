@@ -38,6 +38,9 @@ Spin up multiple Slices and UPF instances.
 Support multiple network options, including SR-IOV.
 
 ## Stage 7: Incorporate SD-RAN
+
+Integrate SDRAN-in-a-Box into OnRamp:
+
 * Prune options (focus on OAI Hardware & RAN Sim)
 * Run on RKE2.0 (rather than Kubespray)
 * Integrate with SD-Core (rather than OMEC)
