@@ -20,7 +20,11 @@ An initial version of this exists. Remaining tasks include:
 * Add a second (and third) base station
 * Continuously monitor from Raspberry Pi + Dongle
 
-## Stage 4: Scale Cluster
+## Stage 4: Runtime Control
+
+An initial version of this exists.
+
+## Stage 5: Scale Cluster
 
 Grow the cluster from a single server to multiple
 servers. Work on this stage is underway, and includes 
@@ -29,18 +33,22 @@ scale separately. The approach will also unify how
 the Kubernetes cluster connects to external RAN 
 elements (whether they are physical or simulated).
 
-## Stage 5: Scale SD-Core
+## Stage 6: Scale SD-Core
 
 Spin up multiple Slices and UPF instances.
 
-## Stage 6: Generalize Network Config
+## Stage 7: Optimize the Network
 
-Support multiple network options, including SR-IOV.
+Support other network configurations, such as SR-IOV.
 
-## Stage 7: Incorporate SD-RAN
+## Stage 8: Incorporate SD-RAN
 
 Integrate SDRAN-in-a-Box into OnRamp:
 
 * Prune options (focus on OAI Hardware & RAN Sim)
 * Run on RKE2.0 (rather than Kubespray)
 * Integrate with SD-Core (rather than OMEC)
+
+## Stage N: Other
+
+The above list is not meant to be exhaustive. 
