@@ -2,19 +2,19 @@ High-level Roadmap for the Aether OnRamp project.
 
 ## Stage 1: Get Started
 
-An initial version of this exists. Remaining tasks include:
+An initial version exists. Remaining tasks include:
 * Specify requirements for BYO-Kubernetes scenarios.
 
 ## Stage 2: GitOps
 
-An initial version of this exists. Remaining tasks include:
+An initial version exists. Remaining tasks include:
 * Add missing component (from https://github.com/opennetworkinglab/aether-configs)
 * Automatically load AMP config files (ROC Models & Monitoring Dashboards)
 * Reconcile with manual approach (e.g., values.yaml files, clean-related targets, milestones)
 
 ## Stage 3: Physical Base Stations
 
-An initial version of this exists. Remaining tasks include:
+An initial version exists. Remaining tasks include:
 * Monitoring dashboard is incomplete
 * Better describe the "SIM burning" process
 * Add a second (and third) base station
@@ -22,7 +22,8 @@ An initial version of this exists. Remaining tasks include:
 
 ## Stage 4: Runtime Control
 
-An initial version of this exists.
+An initial version exists. Remaining tasks include:
+* Incorporate identity management & authorization.
 
 ## Stage 5: Scale Cluster
 
