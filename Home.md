@@ -24,7 +24,7 @@ An initial version exists. Remaining tasks include:
 
 An initial version exists. Remaining tasks include:
 * Enable secure login by running a Keyclock Server 
-(see https://docs.aetherproject.org/master/developer/roc.html#securing-roc).
+(https://docs.aetherproject.org/master/developer/roc.html#securing-roc).
 
 ## Stage 5: Scale Cluster
 
