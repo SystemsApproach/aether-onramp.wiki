@@ -24,7 +24,7 @@ An initial version exists. Remaining tasks include:
 ## Stage 4: Runtime Control
 
 An initial version exists. Remaining tasks include:
-* Enable secure login by running a Keyclock Server 
+* Enable secure login using Keyclock
 (https://docs.aetherproject.org/master/developer/roc.html#securing-roc).
 * Develop end-to-end API tests.
 
