@@ -4,6 +4,7 @@ High-level Roadmap for the Aether OnRamp project.
 
 An initial version exists. Remaining tasks include:
 * Specify requirements for BYO-Kubernetes scenarios.
+* Extend gNBsim to support iperf (and/or other user plane workload).
 
 ## Stage 2: GitOps
 
